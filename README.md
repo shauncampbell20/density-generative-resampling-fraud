@@ -10,3 +10,6 @@ GAN pipeline that integrates density-based noise filtering and boundary refineme
 was implemented, and the results indicate that while density-based methods offer
 high statistical fidelity, the GAN-based pipeline can significantly improve F-1 and 
 precision in gradient-based classifiers.
+
+### Dataset
+Dataset can be found here: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
